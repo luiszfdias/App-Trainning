@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <title>App Workout</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./assets/icon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+
+<!-- INICIO BODY -->
+<body>
+    <!-- HEADER -->
+<header class="header">
+    <button data-page="home" class="btn">Home</button>
+    <button data-page="workouts" class="btn">Workouts of the Week</button>
+    <button data-page="workout-today" class="btn">Today's Workout</button>
+    <button data-page="stopwatch" class="btn">Stopwatch</button>
+</header>
+<div class="main-content">
+    <!-- HOME -->
+     <div 
+     id="home-page"
+     class="page">
+        <h1>Welcome to the Workout App</h1>
+        <p>Select a section from the navigation above to get started.</p>
+        <!-- Botão com imagem para ir para a página de treino do dia -->
+        <div class="select-workout" data-page="workout-today">
+            <img src="./assets/btn-lets-workout.jpg" alt="Woman with barbell on back - Start workout">
+            <button class="button-workout">Let's workout!</button>
+        </div>
+
+     </div>
+    <!-- WORKOUTS OF THE WEEK -->
+     <div 
+     id="workouts-page" 
+     class="page">
+
+     </div>
+    <!-- WORKOUT TODAY -->
+     <div 
+     id="workout-today-page" 
+     class="page">
+
+    </div>
+    <!-- STOPWATCH -->
+     <div 
+     id="stopwatch-page" 
+     class="page">
+
+    </div>
+
+</div>
+</body>
+</html>
