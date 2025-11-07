@@ -10,10 +10,10 @@
     
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="./assets/icon.svg">
-
+        
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
     <script src="script.js" defer></script>
 </head>
@@ -28,32 +28,39 @@
     <button data-page="stopwatch" class="btn">Stopwatch</button>
 </header>
 <div class="main-content">
-    <!-- HOME -->
+    <!-- PAGE-HOME -->
      <div 
      id="home-page"
      class="page">
-        <h1>Welcome to the Workout App</h1>
-        <p>Select a section from the navigation above to get started.</p>
+     <div class="welcome-home">
+        <h1>Unlock the Best You!</h1>
+        <p>Let's get started with your workout journey today.</p>
+    </div>
         <!-- Botão com imagem para ir para a página de treino do dia -->
         <div class="select-workout" data-page="workout-today">
-            <img src="./assets/btn-lets-workout.jpg" alt="Woman with barbell on back - Start workout">
+            <img src="./assets/btn-lets-workout.jpg" alt="">
             <button class="button-workout">Let's workout!</button>
+        </div>
+        <div class="button-results">
+            <img src="./assets/btn-results.jpg" alt="">
+            <button>Week's Results</button>
+
         </div>
 
      </div>
-    <!-- WORKOUTS OF THE WEEK -->
+    <!-- PAGE-WORKOUTS OF THE WEEK -->
      <div 
      id="workouts-page" 
      class="page">
 
      </div>
-    <!-- WORKOUT TODAY -->
+    <!-- PAGE-WORKOUT TODAY -->
      <div 
      id="workout-today-page" 
      class="page">
 
     </div>
-    <!-- STOPWATCH -->
+    <!-- PAGE-STOPWATCH -->
      <div 
      id="stopwatch-page" 
      class="page">
